@@ -34,3 +34,38 @@ document.querySelectorAll('.section').forEach((s) => { s.classList.add('reveal')
 
 // ===== Footer year =====
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// ===== Email: copy address on click =====
+// mailto: does nothing when the visitor has no default mail app, so also copy
+// the address and say so. The link still opens a mail app when there is one.
+const toast = document.createElement('div');
+toast.className = 'toast';
+toast.setAttribute('role', 'status');
+document.body.appendChild(toast);
+let toastTimer;
+
+function showToast(msg) {
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 3000);
+}
+
+function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+  const ta = Object.assign(document.createElement('textarea'), { value: text });
+  ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  const ok = document.execCommand('copy');
+  ta.remove();
+  return ok ? Promise.resolve() : Promise.reject();
+}
+
+document.querySelectorAll('a[href^="mailto:"]').forEach((a) => {
+  a.addEventListener('click', () => {
+    const email = a.getAttribute('href').slice(7);
+    copyText(email)
+      .then(() => showToast(`Email copied: ${email}`))
+      .catch(() => showToast(email));
+  });
+});

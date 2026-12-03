@@ -259,3 +259,12 @@ ul { list-style: none; }
   .integration-grid, .mini-projects { grid-template-columns: 1fr; }
   .flow-node { width: 100%; max-width: none; }
 }
+
+/* ===== Toast (email copied) ===== */
+.toast {
+  position: fixed; left: 50%; bottom: 2rem; transform: translate(-50%, 1rem);
+  background: var(--bg-soft); color: var(--text); border: 1px solid var(--accent);
+  border-radius: 8px; padding: .7rem 1.1rem; font-family: var(--font-mono); font-size: .85rem;
+  opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 100;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
