@@ -1,0 +1,3 @@
+# Files GitHub Pages must not publish
+exclude:
+  - CLAUDE.md
