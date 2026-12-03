@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mior Azuan — Software Developer</title>
+  <meta name="description" content="Portfolio of Mior Azuan Bin Mior Abidin, Software Developer specialising in Java, Angular and healthcare system integration." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    // Apply saved theme before render (prevents flash)
+    (function () {
+      var t = localStorage.getItem('theme') ||
+        (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo"><span class="accent">~/</span>mior<span class="blink">_</span></a>
+      <nav class="nav-links">
+        <a href="#about"><span class="num">01.</span>about</a>
+        <a href="#experience"><span class="num">02.</span>experience</a>
+        <a href="#projects"><span class="num">03.</span>projects</a>
+        <a href="#integration"><span class="num">04.</span>integration</a>
+        <a href="#skills"><span class="num">05.</span>skills</a>
+        <a href="#contact"><span class="num">06.</span>contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+        <span class="icon-sun">☀</span><span class="icon-moon">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero container">
+      <p class="mono muted">$ whoami</p>
+      <h1>Mior Azuan<br /><span class="muted-strong">Bin Mior Abidin</span></h1>
+      <p class="mono typed-line">
+        <span class="accent">&gt;</span> <span id="typed"></span><span class="cursor">▍</span>
+      </p>
+      <p class="lead">
+        Software Developer building and supporting mission-critical healthcare systems —
+        from Angular &amp; Java web apps to hospital system integrations.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">view_projects()</a>
+        <a href="#contact" class="btn btn-ghost">contact_me()</a>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section container">
+      <h2 class="section-title"><span class="num">01.</span> about.md</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Hi! I'm <strong>Mior Azuan</strong>, a Software Developer with a degree in
+            <strong>Computer Science (Software Engineering)</strong> from Universiti Malaysia Terengganu.
+          </p>
+          <p>
+            Since 2022 I've been working on the <strong>Blood Bank Information System (BBISv2)</strong>
+            for Pusat Darah Negara — starting in application support and moving into full system
+            development. That journey gave me a rare end-to-end view: I build features, debug
+            production issues, integrate hospital systems and see first-hand how users rely on them.
+          </p>
+          <p>
+            I enjoy breaking down complex problems, finding root causes and shipping solutions
+            that keep critical systems stable and reliable.
+          </p>
+        </div>
+        <div class="code-card">
+          <div class="code-head">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="code-file">developer.json</span>
+          </div>
+<pre class="code-body"><code>{
+  <span class="k">"name"</span>: <span class="s">"Mior Azuan Bin Mior Abidin"</span>,
+  <span class="k">"role"</span>: <span class="s">"Software Developer"</span>,
+  <span class="k">"education"</span>: <span class="s">"BSc CS (Software Eng.), UMT"</span>,
+  <span class="k">"domain"</span>: <span class="s">"Healthcare Systems"</span>,
+  <span class="k">"stack"</span>: [<span class="s">"Java"</span>, <span class="s">"Angular"</span>, <span class="s">"SQL"</span>],
+  <span class="k">"languages"</span>: [<span class="s">"Malay"</span>, <span class="s">"English"</span>],
+  <span class="k">"coffee"</span>: <span class="b">true</span>
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="section container">
+      <h2 class="section-title"><span class="num">02.</span> git log --experience</h2>
+
+      <ol class="timeline">
+        <li class="tl-item">
+          <p class="tl-date mono">Jul 2024 — Present</p>
+          <h3>Software Developer <span class="accent">@ BBISv2, Pusat Darah Negara</span></h3>
+          <ul class="tl-points">
+            <li>Design and build web modules with <strong>Angular</strong>, <strong>Java</strong> and <strong>Kendo UI</strong>.</li>
+            <li>Develop system enhancements using stored procedures (e.g. NAT enhancement) and deploy them smoothly into the live system.</li>
+            <li>Integrate machines into the system, build <strong>RESTful API middleware</strong> between machines and BBISv2, and massage machine data into the database.</li>
+            <li>Integrate third-party systems via <strong>Mirth Connect</strong>, including HIS@KKM for Hospital Sultan Ismail.</li>
+            <li>Debug complex Java &amp; JavaScript issues and drive root-cause fixes with the dev team.</li>
+            <li>Run integration testing, UAT, PAT and FAT with stakeholders; manage incidents within SLA.</li>
+          </ul>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date mono">Nov 2022 — Jun 2024</p>
+          <h3>Application Support <span class="accent">@ BBISv2, Pusat Darah Negara</span></h3>
+          <ul class="tl-points">
+            <li>Delivered 2nd-level support for the Ministry of Health's Blood Bank System.</li>
+            <li>Managed tickets via <strong>Jira Service Desk</strong> and BBIS Helpdesk; analysed trends to improve service.</li>
+            <li>Troubleshot bugs through system logs and applied data patches to keep data accurate.</li>
+            <li>Provided onsite &amp; remote support (TeamViewer, AnyDesk) and trained end-users.</li>
+          </ul>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date mono">Jul 2021 — Jan 2022</p>
+          <h3>Intern Trainee <span class="accent">@ All Be Connect Sdn Bhd</span></h3>
+          <ul class="tl-points">
+            <li>Designed and built the company website using <strong>WordPress</strong>.</li>
+            <li>Turned design concepts into functional, interactive UIs with the design team.</li>
+          </ul>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date mono">2018 — 2022</p>
+          <h3>BSc Computer Science (Software Engineering) <span class="accent">@ Universiti Malaysia Terengganu</span></h3>
+        </li>
+        <li class="tl-item">
+          <p class="tl-date mono">2017 — 2018</p>
+          <h3>Science Matriculation <span class="accent">@ Kolej Matrikulasi Perak</span></h3>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section container">
+      <h2 class="section-title"><span class="num">03.</span> projects/</h2>
+
+      <article class="project featured">
+        <div class="project-meta">
+          <p class="mono accent small">// featured project</p>
+          <h3>BBISv2</h3>
+          <p class="mono muted small">Blood Bank Information System v2 — Pusat Darah Negara</p>
+          <p>
+            The national blood bank system used by the Ministry of Health to manage blood donation,
+            processing and distribution. I've worked on it from both sides — supporting users in
+            production and developing new features.
+          </p>
+          <ul class="project-points">
+            <li>Built responsive modules with Angular + Kendo UI on a Java back end</li>
+            <li>Delivered enhancements via stored procedures with zero-disruption deployment</li>
+            <li>Integrated lab hardware &amp; external systems through Mirth Connect</li>
+            <li>Led testing cycles (Integration, UAT, PAT, FAT) to production readiness</li>
+          </ul>
+          <ul class="tags">
+            <li>Java</li><li>Angular</li><li>Kendo UI</li><li>JavaScript</li><li>SQL</li><li>Mirth Connect</li>
+          </ul>
+        </div>
+        <div class="project-visual">
+          <img src="images/bbisv2.png" alt="BBISv2 login screen — Blood Bank Information System" loading="lazy" />
+        </div>
+      </article>
+
+      <div class="mini-projects">
+        <article class="mini">
+          <p class="mono accent small">// integration</p>
+          <h3>HIS@KKM × BBIS Integration</h3>
+          <p>
+            Integrated the Health Information System (HIS@KKM) with the
+            Blood Bank Information System for seamless data exchange and synchronisation —
+            improving data accuracy and hospital workflows.
+          </p>
+          <ul class="tags"><li>Mirth Connect</li><li>HL7 / API</li><li>Java</li></ul>
+        </article>
+        <article class="mini">
+          <p class="mono accent small">// web</p>
+          <h3>All Be Connect Website</h3>
+          <p>
+            Designed and developed a user-friendly, visually engaging company website on
+            <strong>WordPress</strong> during my internship — turning design concepts into a
+            responsive site the team could update on their own.
+          </p>
+          <ul class="tl-points">
+            <li>Built and customised pages with a WordPress theme &amp; plugins</li>
+            <li>Styled layouts with custom CSS to match the design</li>
+            <li>Set up content so non-technical staff could manage it</li>
+          </ul>
+          <ul class="tags"><li>WordPress</li><li>PHP</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== INTEGRATION ===== -->
+    <section id="integration" class="section container">
+      <h2 class="section-title"><span class="num">04.</span> integration/</h2>
+      <p class="lead section-lead">
+        Connecting machines and systems so data flows automatically — no manual re-entry,
+        fewer errors, faster results.
+      </p>
+
+      <!-- Flow diagram -->
+      <div class="flow mono" aria-label="Machine to middleware to system data flow">
+        <div class="flow-node">
+          <span class="flow-icon">⚙</span>
+          <strong>Machine</strong>
+          <span class="muted small">lab equipment</span>
+        </div>
+        <div class="flow-arrow"><span class="small muted">results</span><span class="arrow">⇄</span></div>
+        <div class="flow-node flow-mid">
+          <span class="flow-icon">{ }</span>
+          <strong>Middleware</strong>
+          <span class="muted small">RESTful API</span>
+        </div>
+        <div class="flow-arrow"><span class="small muted">JSON</span><span class="arrow">⇄</span></div>
+        <div class="flow-node">
+          <span class="flow-icon">▣</span>
+          <strong>BBISv2</strong>
+          <span class="muted small">core system</span>
+        </div>
+      </div>
+
+      <div class="integration-grid">
+        <article class="mini">
+          <p class="mono accent small">// 01 machine integration</p>
+          <h3>Machine-to-System Integration</h3>
+          <p>
+            Integrated machines directly into the information system so results and
+            readings are captured automatically instead of being keyed in by hand.
+          </p>
+          <ul class="tl-points">
+            <li>Mapped machine output formats to system data structures</li>
+            <li>Massaged raw machine data into clean, database-ready records</li>
+            <li>Validated data accuracy end-to-end before go-live</li>
+            <li>Handled connectivity issues, retries and error logging</li>
+            <li>Tested with users through integration testing &amp; UAT</li>
+          </ul>
+          <ul class="tags"><li>Mirth Connect</li><li>Java</li><li>SQL</li></ul>
+        </article>
+
+        <article class="mini">
+          <p class="mono accent small">// 02 middleware</p>
+          <h3>RESTful API Middleware</h3>
+          <p>
+            Developed a middleware layer that sits between the machines and the system,
+            exposing RESTful APIs to receive, transform and forward data reliably.
+          </p>
+          <ul class="tl-points">
+            <li>Designed REST endpoints for sending &amp; receiving machine data</li>
+            <li>Transformed and validated payloads before saving to the database</li>
+            <li>Decoupled machines from the core system for easier maintenance</li>
+            <li>Added logging &amp; monitoring to trace every transaction</li>
+          </ul>
+          <ul class="tags"><li>RESTful API</li><li>JSON</li><li>Java</li><li>Middleware</li></ul>
+        </article>
+
+        <article class="mini mini-wide">
+          <p class="mono accent small">// 03 data massaging</p>
+          <h3>Machine Data → Database</h3>
+          <p>
+            Raw machine output is rarely database-ready. I built the logic that massages it —
+            parsing, cleaning and reshaping each message so it lands in the database accurate,
+            consistent and ready for use.
+          </p>
+          <ol class="pipeline mono">
+            <li><span class="step">01</span>receive<span class="muted small">raw message</span></li>
+            <li><span class="step">02</span>parse<span class="muted small">extract fields</span></li>
+            <li><span class="step">03</span>clean<span class="muted small">trim, normalise units &amp; formats</span></li>
+            <li><span class="step">04</span>validate<span class="muted small">required fields, ranges, duplicates</span></li>
+            <li><span class="step">05</span>map<span class="muted small">machine codes → system codes</span></li>
+            <li><span class="step">06</span>store<span class="muted small">insert / update database</span></li>
+          </ol>
+          <ul class="tags"><li>Data Transformation</li><li>SQL</li><li>Stored Procedures</li><li>Java</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section container">
+      <h2 class="section-title"><span class="num">05.</span> skills.ts</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <p class="mono accent">languages</p>
+          <ul><li>Java</li><li>JavaScript</li><li>C# / C++</li></ul>
+        </div>
+        <div class="skill-box">
+          <p class="mono accent">frontend</p>
+          <ul><li>Angular</li><li>Kendo UI</li><li>HTML5 / CSS3</li><li>WordPress</li></ul>
+        </div>
+        <div class="skill-box">
+          <p class="mono accent">backend &amp; data</p>
+          <ul><li>Node.js</li><li>ASP.NET</li><li>MySQL / PostgreSQL</li><li>Stored Procedures</li></ul>
+        </div>
+        <div class="skill-box">
+          <p class="mono accent">integration</p>
+          <ul><li>RESTful API</li><li>Middleware</li><li>Machine Integration</li><li>Data Massaging / ETL</li><li>Mirth Connect</li><li>HIS@KKM</li></ul>
+        </div>
+        <div class="skill-box">
+          <p class="mono accent">tools</p>
+          <ul><li>Git / GitHub / GitLab</li><li>NetBeans</li><li>DBeaver</li><li>Visual Studio Code</li><li>Jira Service Desk</li><li>SharePoint</li></ul>
+        </div>
+        <div class="skill-box">
+          <p class="mono accent">practices</p>
+          <ul><li>UAT / PAT / FAT</li><li>Incident &amp; Problem Management</li><li>Debugging &amp; RCA</li><li>User Training</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section container contact">
+      <h2 class="section-title center"><span class="num">06.</span> contact()</h2>
+      <p class="lead center">
+        Have a project, a job opportunity, or just want to chat? My inbox is always open.
+      </p>
+      <!-- TODO: put your real email here -->
+      <a href="mailto:email@example.com" class="btn btn-primary">say_hello()</a>
+      <div class="socials mono">
+        <a href="https://github.com/miorazuan-dev/mior0199.github.io" target="_blank" rel="noopener">github</a>
+        <span class="muted">/</span>
+        <a href="https://www.linkedin.com/in/mior-azuan-217689215/" target="_blank" rel="noopener">linkedin</a>
+        <span class="muted">/</span>
+        <!-- TODO: add your real resume link -->
+        <a href="#" target="_blank" rel="noopener">resume.pdf</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono muted">
+    <p>&lt;/&gt; built by Mior Azuan · © <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
